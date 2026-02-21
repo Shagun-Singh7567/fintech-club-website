@@ -1,0 +1,113 @@
+{
+    "leadership": {
+      "president": { "name": "Aarav Kapoor" },
+      "vicePresident": { "name": "Ishita Malhotra" }
+    },
+    "teams": [
+      {
+        "teamName": "Technical Team",
+        "leads": [
+          { "name": "Rohan Desai" }
+        ],
+        "coLeads": [
+          { "name": "Neha Kulkarni" }
+        ],
+        "coreMembers": [
+          { "name": "Aditya Nair" },
+          { "name": "Sneha Iyer" },
+          { "name": "Vikram Joshi" }
+        ]
+      },
+      {
+        "teamName": "Marketing Analyst Team",
+        "leads": [
+          { "name": "Kavya Sharma" }
+        ],
+        "coLeads": [
+          { "name": "Yash Mehta" }
+        ],
+        "coreMembers": [
+          { "name": "Tanvi Rao" },
+          { "name": "Harsh Vardhan" }
+        ]
+      },
+      {
+        "teamName": "PR & Outreach Team",
+        "leads": [
+          { "name": "Simran Chawla" }
+        ],
+        "coLeads": [
+          { "name": "Arjun Bhatia" }
+        ],
+        "coreMembers": [
+          { "name": "Meera Pillai" },
+          { "name": "Ritika Sinha" }
+        ]
+      },
+      {
+        "teamName": "Content Team",
+        "leads": [
+          { "name": "Devansh Gupta" }
+        ],
+        "coLeads": [
+          { "name": "Ananya Reddy" }
+        ],
+        "coreMembers": [
+          { "name": "Kritika Jain" },
+          { "name": "Rishabh Verma" }
+        ]
+      },
+      {
+        "teamName": "Social Media Team",
+        "leads": [
+          { "name": "Aisha Khan" }
+        ],
+        "coLeads": [
+          { "name": "Manav Arora" }
+        ],
+        "coreMembers": [
+          { "name": "Sanya Kapoor" },
+          { "name": "Dhruv Agarwal" }
+        ]
+      },
+      {
+        "teamName": "Events Management Team",
+        "leads": [
+          { "name": "Nikhil Sharma" }
+        ],
+        "coLeads": [
+          { "name": "Priyanka Das" }
+        ],
+        "coreMembers": [
+          { "name": "Kabir Malhotra" },
+          { "name": "Ira Banerjee" }
+        ]
+      },
+      {
+        "teamName": "Design Team",
+        "leads": [
+          { "name": "Siddharth Roy" }
+        ],
+        "coLeads": [
+          { "name": "Lavanya Menon" }
+        ],
+        "coreMembers": [
+          { "name": "Aman Khanna" },
+          { "name": "Pooja Nambiar" }
+        ]
+      },
+      {
+        "teamName": "Operations Team",
+        "leads": [
+          { "name": "Varun Shetty" }
+        ],
+        "coLeads": [
+          { "name": "Riya Thakur" }
+        ],
+        "coreMembers": [
+          { "name": "Sahil Chopra" },
+          { "name": "Nandini Rao" }
+        ]
+      }
+    ]
+  }
