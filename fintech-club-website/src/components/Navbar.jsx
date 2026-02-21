@@ -2,11 +2,6 @@ import { NavLink } from "react-router-dom";
 import logo from "../logo192.png"; // adjust path if needed
 
 export default function Navbar() {
-  const linkStyle =
-    "relative px-2 py-1 transition duration-300 hover:text-cyan-400";
-
-  const activeStyle = "text-cyan-400 after:w-full";
-
   return (
     <nav className="relative bg-black/90 backdrop-blur-md border-b border-cyan-800 shadow-[0_4px_30px_rgba(6,182,212,0.15)] sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-10 py-5 flex justify-between items-center">
