@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "Finwizz",
+    "date": "13 December 2022",
+    "description": "Finwizz celebrated financial literacy and investment banking, drawing an enthusiastic response. After three intense rounds of eliminations and knockouts, Team Margin Call clinched the title of Big Bull, with Team Equity securing the runner-up position.",
+    "image": "https://res.cloudinary.com/di3ornybo/image/upload/v1757871263/financeCarnival2_su37w7.png"
+  },
+  {
+    "id": 2,
+    "title": "Beyond the Blocks",
+    "date": "4 May 2023",
+    "description": "Beyond the Blocks saw participation from over 500 students. The event featured entrepreneur Jaskaran Manocha as the keynote speaker. Students gained insights into blockchain technology and Web3 applications.",
+    "image": "https://res.cloudinary.com/di3ornybo/image/upload/v1757871263/financeCarnival2_su37w7.png"
+  },
+  {
+    "id": 3,
+    "title": "StockQuest",
+    "date": "13 October 2023",
+    "description": "StockQuest began with a Slido quiz narrowing 40 teams to 30, followed by 1v1 battles reducing them to 15. In Level 3, teams tackled challenges and riddles, with 5 advancing. The final round featured an on-stage buzzer battle among the top 5 teams. A total of 124 students participated.",
+    "image": "https://res.cloudinary.com/di3ornybo/image/upload/v1757871263/financeCarnival2_su37w7.png"
+  },
+  {
+    "id": 4,
+    "title": "BNB Chain University Roadshow",
+    "date": "8 May 2023",
+    "description": "The BNB Chain University Roadshow featured musical performances by students and a comprehensive blockchain workshop conducted by the BNB team. The session covered blockchain fundamentals and hashing algorithms. A quiz followed the workshop, where 15 winners received swag. A total of 289 students registered and 200 actively participated.",
+    "image": "https://res.cloudinary.com/di3ornybo/image/upload/v1757871263/financeCarnival2_su37w7.png"
+  },
+  {
+    "id": 5,
+    "title": "CodeQuest Finanza",
+    "date": "2023",
+    "description": "CodeQuest Finanza began with teams receiving INR 10,00,000 in virtual cash for a real-time paper trading simulation on the StockGro platform. Top-performing teams advanced to a second day of coding-finance puzzles and a treasure hunt. Eeman Majumder delivered a speaker session emphasizing innovation and mentorship. The hackathon concluded with final presentations and an award ceremony. 290 students participated.",
+    "image": "https://res.cloudinary.com/di3ornybo/image/upload/v1757871263/financeCarnival2_su37w7.png"
+  },
+  {
+    "id": 6,
+    "title": "FenGen AI Hackathon",
+    "date": "2024",
+    "description": "FenGen AI Hackathon featured a speaker session by Eeman Majumder focusing on innovation, followed by team formation and mentorship. Participants developed and refined ideas over two days before presenting to judges. The event concluded with an award ceremony recognizing outstanding contributions. 290 students participated.",
+    "image": "https://res.cloudinary.com/di3ornybo/image/upload/v1757871263/financeCarnival2_su37w7.png"
+  },
+  {
+    "id": 7,
+    "title": "FinFit 2025",
+    "date": "2025",
+    "description": "FinFit 2025 was designed as a premier speaker session centered on financial fitness. Industry experts simplified complex financial topics and provided guidance on personal finance and career growth. The session bridged academic knowledge with real-world market insights in a highly interactive format.",
+    "image": "https://res.cloudinary.com/di3ornybo/image/upload/v1757871263/financeCarnival2_su37w7.png"
+  },
+  {
+    "id": 8,
+    "title": "Finance Carnival 2025",
+    "date": "2025",
+    "description": "Finance Carnival 2025 was a high-energy engagement event focused on building student community beyond academics. Interactive games such as musical chairs and rapid-fire challenges created a lively atmosphere and encouraged large-scale participation, demonstrating strong student mobilization.",
+    "image": "https://res.cloudinary.com/di3ornybo/image/upload/v1757871263/financeCarnival2_su37w7.png"
+  }
+]
